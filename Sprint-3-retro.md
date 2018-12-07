@@ -1,4 +1,4 @@
-Points poistifs:
+Points positifs:
 - bcp de travail de fait sur l'ensemble du projet. Bcp d'US et faites dans les temps. malgré un probleme de dernière minute.
 
 Points négatifs:
